@@ -100,6 +100,8 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 
 **[back to top](#table-of-contents)**
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local video structure analysis and editable VFML project exports through CLI and MCP; generation adapters remain incomplete.
 ## Related work
 
 [🔝](https://github.com/nanogiants/awesome-ai-tools#table-of-contents)
