@@ -100,6 +100,8 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 
 **[back to top](#table-of-contents)**
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured model drawing instructions, replayable whiteboard lessons and maintainer-run model comparisons; new generation requires API keys.
 ## Related work
 
 [🔝](https://github.com/nanogiants/awesome-ai-tools#table-of-contents)
