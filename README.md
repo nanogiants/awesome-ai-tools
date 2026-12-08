@@ -60,6 +60,7 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 ## Marketing
 
 ### Copy Writing
+- [HumanPen](https://humanpen.net/) - Rewrites whole DOCX and PPTX documents in place in the document's original language across 35 languages including Arabic.
 - [Insta|text](https://instatext.io/) - Improves your writing style to sound more professional, casual or whatever you want to achieve. 
 - [Rytr](https://rytr.me/) - AI writing assistant the helps creating high-quality content
 - [Taskade](https://taskade.com/) - AI outlining and mind mapping with collaborative real-time editing.
