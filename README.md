@@ -97,6 +97,7 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 ### Building AI apps
 - [Helicone AI](https://github.com/Helicone/helicone) - Open-source LLM observability platform for logging, monitoring, and debugging AI applications.
 - [Dify](https://github.com/langgenius/dify) - One API for plugins and datasets, one interface for prompt engineering and visual operation, all for creating powerful AI applications. 
+- [Muart API](https://muart.ai/) - Unified pay-as-you-go multimodal AI API gateway and MCP server for integrating image, video, and speech models into AI applications.
 
 **[back to top](#table-of-contents)**
 
