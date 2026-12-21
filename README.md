@@ -100,6 +100,8 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 
 **[back to top](#table-of-contents)**
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A runnable tutor reference showing table-driven action permissions, source-grounded study planning and code-judged behavior checks; external model calls require API keys.
 ## Related work
 
 [🔝](https://github.com/nanogiants/awesome-ai-tools#table-of-contents)
