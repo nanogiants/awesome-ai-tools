@@ -62,6 +62,7 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 ### Copy Writing
 - [Insta|text](https://instatext.io/) - Improves your writing style to sound more professional, casual or whatever you want to achieve. 
 - [Rytr](https://rytr.me/) - AI writing assistant the helps creating high-quality content
+- [Sofia](https://www.sofia-post.com/en) - Write social captions from photos and schedule the posts in WhatsApp.
 - [Taskade](https://taskade.com/) - AI outlining and mind mapping with collaborative real-time editing.
 
 ### Lead Generation
