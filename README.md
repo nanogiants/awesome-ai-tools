@@ -79,6 +79,7 @@ If you want to contribute to this list, send a PR! Thanks for your awesome contr
 - [Github Copilot](https://copilot.github.com/) - AI system by Github built on top of Codes that translates natural language to code. Can be integrated in many IDEs (such as VS Code)
 - [Safurai](https://www.safurai.com/) - Safurai is the AI Code Assistant that saves you time in changing, optimizing, and searching code.
 - [AIHelperBot](https://aihelperbot.com/) - Build SQL queries using AI
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc with S1 Mini/S1/S1 Pro/S2/Coder/S3 free models, premium S4/S4.1, API and Seb AI Studio.
 
 ### Code checking
 
